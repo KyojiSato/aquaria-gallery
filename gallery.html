@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Gallery | Aquaria</title>
+  <meta name="description" content="カテゴリとタグで絞り込めるアクアリウム・ギャラリー。">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/gallery.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <div class="brand">Aquaria <small>Gallery</small></div>
+      <nav class="nav" aria-label="メニュー">
+        <a href="./index.html">Home</a>
+        <a href="./gallery.html" aria-current="page">Gallery</a>
+        <a href="./species/neon-tetra.html">Species</a>
+        <a class="btn btn--primary" href="./index.html#contact">お取り寄せ相談</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section__head">
+        <h1 class="section__title">ギャラリー</h1>
+      </div>
+
+      <div class="filters" role="search">
+        <label>
+          カテゴリ
+          <select id="filter-cat">
+            <option value="">すべて</option>
+            <option value="freshwater">淡水</option>
+            <option value="saltwater">海水</option>
+            <option value="plants">水草</option>
+          </select>
+        </label>
+        <label>
+          タグ検索
+          <input id="filter-q" type="search" placeholder="例：beginner peaceful small">
+        </label>
+      </div>
+
+      <div class="grid" style="margin-top: var(--space-3)">
+        <article class="card" data-card data-cat="freshwater" data-tag="small peaceful beginner">
+          <img class="card__img" src="images/gallery/neon-tetra.jpg" alt="ネオンテトラ" data-zoom>
+          <div class="card__body">
+            <h3 class="card__title">ネオンテトラ</h3>
+            <div class="badges"><span class="badge">￥</span><span class="badge badge--stock">取寄可</span><span class="badge">淡水</span></div>
+            <div class="card__actions"><a class="btn btn--ghost" href="species/neon-tetra.html">詳細</a></div>
+          </div>
+        </article>
+
+        <article class="card" data-card data-cat="plants" data-tag="mid green">
+          <img class="card__img" src="images/gallery/amazon-plant.jpg" alt="アマゾン水草" data-zoom>
+          <div class="card__body">
+            <h3 class="card__title">アマゾン水草</h3>
+            <div class="badges"><span class="badge">￥￥</span><span class="badge">水草</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-card data-cat="saltwater" data-tag="reef colorful">
+          <img class="card__img" src="images/gallery/clownfish.jpg" alt="カクレクマノミ" data-zoom>
+          <div class="card__body">
+            <h3 class="card__title">カクレクマノミ</h3>
+            <div class="badges"><span class="badge">￥￥</span><span class="badge">海水</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2025 Aquaria Gallery</div>
+  </footer>
+
+  <script type="module" src="js/filter.js"></script>
+  <script type="module" src="js/lightbox.js"></script>
+</body>
+</html>

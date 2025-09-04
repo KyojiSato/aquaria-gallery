@@ -1,0 +1,4 @@
+/* gallery specific fine-tuning */
+.card .badge{background: color-mix(in oklab, white 80%, var(--accent) 20% / 4%);}
+.card a{color:var(--accent); text-decoration:none}
+.card a:hover{text-decoration:underline}

@@ -1,0 +1,22 @@
+:root{
+  --bg: #F7FAFC;              /* ほんのり青味のある白 */
+  --fg: #2C3E50;              /* 落ち着いた濃紺 */
+  --muted: color-mix(in oklab, var(--fg) 55%, #fff 45%);
+  --accent: #4AA3DF;          /* 水面の反射 */
+  --accent-2: #66C2A5;        /* 水草の緑 */
+  --line: color-mix(in oklab, var(--fg) 15%, #fff 85%);
+  --radius: 16px;
+  --shadow: 0 8px 30px rgba(0,0,0,.08);
+  --container: min(92vw, 1200px);
+  --space-1: .5rem; --space-2: 1rem; --space-3: 1.5rem; --space-4: 2rem; --space-5: 3rem;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg: #0E151B;
+    --fg: #E6EEF4;
+    --muted: color-mix(in oklab, var(--fg) 45%, #000 55%);
+    --line: color-mix(in oklab, var(--fg) 25%, #000 75%);
+    --accent: #5EB2F0;
+    --accent-2: #7BD3BE;
+  }
+}

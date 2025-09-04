@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Aquaria Gallery | 癒しの熱帯魚ギャラリー</title>
+  <meta name="description" content="淡水・海水・水草のフォトギャラリー。ショップの匂いを残した展示サイト。">
+  <link rel="icon" href="images/favicon.ico" sizes="any">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/gallery.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <div class="brand">Aquaria <small>Gallery</small></div>
+      <nav class="nav" aria-label="メニュー">
+        <a href="./index.html">Home</a>
+        <a href="./gallery.html">Gallery</a>
+        <a href="./species/neon-tetra.html">Species</a>
+        <a class="btn btn--primary" href="./#contact">お取り寄せ相談</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>揺らぐ光、澄む水、泳ぐいのち。</h1>
+        <p>ギャラリー主体で、ショップの匂いを少し。</p>
+        <a class="btn btn--ghost" href="./gallery.html">作品を見る</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">新着</h2>
+          <a class="btn" href="./gallery.html">すべて見る</a>
+        </div>
+        <div class="grid">
+          <!-- Sample cards -->
+          <article class="card">
+            <img class="card__img" src="images/gallery/neon-tetra.jpg" alt="ネオンテトラ" data-zoom>
+            <div class="card__body">
+              <h3 class="card__title">ネオンテトラ</h3>
+              <div class="badges"><span class="badge">￥</span><span class="badge badge--stock">取寄可</span><span class="badge">淡水</span></div>
+              <div class="card__actions">
+                <a class="btn btn--ghost" href="species/neon-tetra.html">詳細</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card__img" src="images/gallery/amazon-plant.jpg" alt="アマゾン水草" data-zoom>
+            <div class="card__body">
+              <h3 class="card__title">アマゾン水草</h3>
+              <div class="badges"><span class="badge">￥￥</span><span class="badge">水草</span></div>
+              <div class="card__actions">
+                <a class="btn btn--ghost" href="gallery.html#plants">類似を見る</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">お問い合わせ</h2>
+        </div>
+        <p>展示個体のお取り寄せ・在庫確認などはフォームからご相談ください。</p>
+        <p><a class="btn btn--primary" href="mailto:info@example.com?subject=Aquaria%20Gallery%20相談">メールで相談する</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2025 Aquaria Gallery</div>
+  </footer>
+
+  <script src="js/nav.js" defer></script>
+  <script type="module" src="js/lightbox.js"></script>
+</body>
+</html>

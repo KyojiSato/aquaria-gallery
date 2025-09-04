@@ -1,0 +1,95 @@
+@import url('./tokens.css');
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:system-ui, -apple-system, "Noto Sans JP", "Segoe UI", Roboto, Ubuntu, "Helvetica Neue", Arial, sans-serif;
+  color:var(--fg);
+  background:var(--bg);
+  line-height:1.7;
+}
+
+a{color:inherit}
+img{max-width:100%;display:block}
+
+.container{width:var(--container); margin-inline:auto;}
+
+.site-header{
+  position:sticky; top:0; z-index:50;
+  backdrop-filter:saturate(1.2) blur(6px);
+  background: color-mix(in oklab, var(--bg) 65%, transparent 35%);
+  border-bottom:1px solid var(--line);
+}
+.site-header__inner{
+  display:flex; align-items:center; gap:1rem;
+  padding: .75rem var(--space-2);
+}
+.brand{font-weight:700; letter-spacing:.02em}
+.brand small{opacity:.7; font-weight:600}
+
+.nav{margin-left:auto; display:flex; gap:.25rem; align-items:center}
+.nav a{
+  display:inline-block; padding:.5rem .8rem; border-radius:999px;
+  text-decoration:none; border:1px solid transparent;
+}
+.nav a:hover{background:color-mix(in oklab, var(--accent) 10%, transparent 90%); border-color:var(--line)}
+
+.btn{display:inline-block; padding:.7rem 1rem; border-radius:999px; text-decoration:none; font-weight:600; border:1px solid var(--accent);}
+.btn--primary{background:var(--accent); color:white; border-color:var(--accent)}
+.btn--ghost{background:transparent; color:var(--accent);}
+
+.hero{
+  min-height:56vh; display:grid; place-items:center; text-align:center;
+  background: radial-gradient(1200px 600px at 50% 0%, color-mix(in oklab, var(--accent) 16%, transparent 84%), transparent),
+              radial-gradient(600px 300px at 85% 20%, color-mix(in oklab, var(--accent-2) 22%, transparent 78%), transparent);
+}
+.hero h1{font-size:clamp(1.6rem, 1.1rem + 2.5vw, 3rem); margin:0 0 .5rem}
+.hero p{margin:0 0 1rem; opacity:.85}
+
+.grid{
+  display:grid; gap:var(--space-3);
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+}
+
+.card{
+  background:white; border:1px solid var(--line); border-radius:var(--radius); overflow:hidden;
+  box-shadow: var(--shadow);
+}
+@media (prefers-color-scheme: dark){
+  .card{background: color-mix(in oklab, #000 10%, var(--bg) 90%);}
+}
+.card__img{aspect-ratio: 4/3; object-fit:cover; width:100%}
+.card__body{padding: var(--space-2)}
+.card__title{margin:0 0 .25rem; font-weight:700}
+.badges{display:flex; flex-wrap:wrap; gap:.4rem; margin:.4rem 0 .6rem}
+.badge{font-size:.8rem; padding:.2rem .55rem; border-radius:999px; border:1px solid var(--line); background: color-mix(in oklab, var(--bg) 70%, white 30%);}
+.badge--stock{border-color: color-mix(in oklab, var(--accent) 50%, var(--line) 50%); color: color-mix(in oklab, var(--accent) 80%, var(--fg) 20%);}
+.card__actions{display:flex; gap:.5rem}
+
+.section{padding: var(--space-5) 0}
+.section__head{display:flex; align-items:flex-end; justify-content:space-between; margin-bottom: var(--space-3)}
+.section__title{margin:0; font-size:1.4rem}
+
+.site-footer{border-top:1px solid var(--line); padding: var(--space-3) 0; opacity:.9}
+
+.filters{display:flex; gap:.6rem; flex-wrap:wrap}
+.filters select, .filters input{
+  padding:.6rem .7rem; border-radius:10px; border:1px solid var(--line); background:white;
+}
+@media (prefers-color-scheme: dark){
+  .filters select, .filters input{background: color-mix(in oklab, #000 8%, var(--bg) 92%); color:var(--fg)}
+}
+
+.product{display:grid; gap:var(--space-3); grid-template-columns: 1fr; align-items:start}
+.product__media img{border-radius:var(--radius); box-shadow:var(--shadow)}
+.product__info .spec{padding-left:1rem}
+.product .ctas{display:flex; gap:.5rem; flex-wrap:wrap}
+@media (min-width: 880px){
+  .product{grid-template-columns: 1.2fr 1fr}
+}
+
+.lb{position:fixed; inset:0; background:rgba(0,0,0,.6); display:none; place-items:center}
+.lb.on{display:grid}
+.lb img{max-width:92vw; max-height:86vh; border-radius:var(--radius); box-shadow:var(--shadow)}
+.lb button{position:absolute; top:1rem; right:1rem; font-size:1.6rem; border:none; background:transparent; color:white; cursor:pointer}
